@@ -1,0 +1,211 @@
+/*
+==========================================================
+GLOBAL STYLES & LAYOUT
+==========================================================
+*/
+/* The `body` selector targets the entire visible page. */
+body {
+  /* `min-height: 100vh` ensures the body is at least as tall as the viewport (the browser window). 
+     This helps the content fill the entire screen, which is especially useful for a footer that needs to stick to the bottom. */
+  min-height: 100vh;
+  /* `display: flex` and `flex-direction: column` turn the body into a flexbox container. 
+     This allows its direct children (header, main, footer) to be arranged vertically in a column. */
+  display: flex;
+  flex-direction: column;
+}
+
+/* These selectors target the header, main, and footer elements. */
+header,
+main,
+footer {
+  /* `max-width` sets a maximum width, preventing the content from becoming too wide on large screens. */
+  max-width: 800px;
+  /* `width: 100%` ensures the elements take up the full width of their container, up to the `max-width`. */
+  width: 100%;
+  /* `margin: 0 auto` centers the block-level elements horizontally on the page. */
+  margin: 0 auto;
+  /* `padding` adds space inside the element, creating a buffer between the content and the edges. */
+  padding: 2rem;
+}
+
+/*
+==========================================================
+HEADER STYLES
+==========================================================
+*/
+/* The `header` selector targets the <header> element. */
+header {
+  /* `display: flex` makes the header a flex container. */
+  display: flex;
+  /* `align-items: center` vertically centers the flex items (the logo and navigation). */
+  align-items: center;
+  /* `justify-content: space-between` places as much space as possible between the flex items. 
+     This pushes the logo to the left and the nav to the right. */
+  justify-content: space-between;
+  /* `gap` adds space between flex items without needing to use margins. */
+  gap: 1rem;
+}
+
+/* The `nav` selector targets the <nav> element. */
+nav {
+  /* `display: flex` makes the navigation a flex container. */
+  display: flex;
+  /* `align-items: center` vertically centers the nav links. */
+  align-items: center;
+  /* `gap` adds space between the links. */
+  gap: 1rem;
+}
+
+/* This selector targets the <i> elements inside the <nav> tag. */
+nav i {
+  /* `font-size` adjusts the size of the social media icons. */
+  font-size: 1.3rem;
+}
+
+/*
+==========================================================
+MAIN & SECTION STYLES
+==========================================================
+*/
+/* These selectors target the main and section elements. */
+main,
+section {
+  /* Both are set to a flex container with a vertical column direction. */
+  display: flex;
+  flex-direction: column;
+}
+
+/* The `main` selector styles the main content area. */
+main {
+  /* `gap` adds vertical space between each `<section>` element within the `<main>`. */
+  gap: 4rem;
+}
+
+/* The `section` selector styles each individual content section. */
+section {
+  /* `gap` adds vertical space between the elements inside each section (e.g., between the heading and the paragraph). */
+  gap: 1rem;
+}
+
+/*
+==========================================================
+SPECIFIC COMPONENT STYLES
+==========================================================
+*/
+/* The `.intro-header` class targets the intro div. */
+.intro-header {
+  /* `padding-top` adds a small amount of space above the intro header. */
+  padding-top: 0.25rem;
+}
+
+/* The `.intro-description` class targets the descriptive paragraph. */
+.intro-description {
+  /* `max-width` limits the width of the paragraph for better readability on wider screens. */
+  max-width: 500px;
+}
+
+/* The `.links-container` class targets the div with the main links. */
+.links-container {
+  /* `display: flex` aligns the links horizontally. */
+  display: flex;
+  /* `align-items: center` vertically centers the items (the links and the arrow icon). */
+  align-items: center;
+  /* `gap` adds space between the links. */
+  gap: 1rem;
+  /* `padding` adds space above and below the container. */
+  padding: 1rem 0;
+}
+
+/* The `.link-arrow` class targets the arrow icon. */
+.link-arrow {
+  /* `color` sets the color of the icon. The `var()` function uses a custom CSS variable for the color. */
+  color: var(--color-link);
+  /* `transform: rotate(-45deg)` rotates the icon by -45 degrees, making it point diagonally. */
+  transform: rotate(-45deg);
+}
+
+/* The `.color-div` class targets the color-picking game container. */
+.color-div {
+  /* `display: flex` and `flex-direction: column` stack the elements inside vertically. */
+  display: flex;
+  flex-direction: column;
+  /* `gap` adds vertical space between the elements. */
+  gap: 0.5rem;
+}
+
+/* The `.cards-grid` class targets the project container. */
+.cards-grid {
+  /* Flexbox is used to stack the project cards vertically. */
+  display: flex;
+  flex-direction: column;
+  /* `gap` adds vertical space between each project card. */
+  gap: 2rem;
+}
+
+/* The `.project-card` class targets each individual project card. */
+.project-card {
+  /* The default is a vertical stack of elements. */
+  display: flex;
+  flex-direction: column;
+  /* `gap` adds space between the two parts of the card (text and image). */
+  gap: 1rem;
+}
+
+/* The `.project-links` class targets the links within a project card. */
+.project-links {
+  /* Flexbox is used to align the links horizontally. */
+  display: flex;
+  /* `align-items` centers them vertically. */
+  align-items: center;
+  /* `gap` adds horizontal space between the links. */
+  gap: 1rem;
+  /* `padding-top` adds space above the links. */
+  padding-top: 0.5rem;
+}
+
+/* The `.tect-list` class (typo in original, should be `.tech-list`) targets the tech tags. */
+.tect-list {
+  /* Flexbox is used to align the tech tags. */
+  display: flex;
+  align-items: center;
+  /* `gap` adds space between the tags. */
+  gap: 0.5rem;
+  /* `flex-wrap: wrap` allows the items to wrap to a new line if the container becomes too narrow. */
+  flex-wrap: wrap;
+  /* `padding` adds vertical space around the list. */
+  padding: 0.25rem 0;
+}
+
+/* This selector targets the `div`s inside `.tect-list`. */
+.tect-list div {
+  /* `padding` adds space inside each tech tag "button". */
+  padding: 0.1rem 0.5rem;
+  /* `border-radius` rounds the corners of the tags. */
+  border-radius: var(--border-radius-small);
+}
+
+/* This class targets the text inside the tech list. */
+.tech-list {
+  /* `font-size` makes the text inside the tech tags smaller. */
+  font-size: 0.8rem;
+}
+
+/*
+==========================================================
+MEDIA QUERIES (RESPONSIVE DESIGN)
+==========================================================
+*/
+/* The `@media` rule applies styles only when the screen width is 640px or greater.
+   This is the start of your responsive design. */
+@media (min-width: 640px) {
+  /* On larger screens, this rule changes the layout of the project card. */
+  .project-card {
+    /* `flex-direction: row` changes the layout from a vertical column to a horizontal row. */
+    flex-direction: row;
+  }
+  /* This rule targets the image container within the project card. */
+  .project-card .img-div {
+    /* It limits the image container's width to 30% on larger screens, allowing the text to take up the remaining space. */
+    max-width: 30%;
+  }
+}
